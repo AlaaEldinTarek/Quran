@@ -1,0 +1,65 @@
+{
+  "surah_number": 97,
+  "ayahs": [
+    {
+      "number": 6126,
+      "number_in_surah": 1,
+      "number_in_page": 1,
+      "text": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+      "page": 598,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6127,
+      "number_in_surah": 2,
+      "number_in_page": 2,
+      "text": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+      "page": 598,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6128,
+      "number_in_surah": 3,
+      "number_in_page": 3,
+      "text": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+      "page": 598,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6129,
+      "number_in_surah": 4,
+      "number_in_page": 4,
+      "text": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ",
+      "page": 598,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6130,
+      "number_in_surah": 5,
+      "number_in_page": 5,
+      "text": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+      "page": 598,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    }
+  ]
+}

@@ -1,0 +1,1948 @@
+{
+  "surahs": [
+    {
+      "number": 1,
+      "name": "الفاتحة",
+      "name_arabic": "الفاتحة",
+      "name_english": "Al-Fatihah",
+      "ayahs_count": 7,
+      "revelation_type": "Meccan",
+      "revelation_order": 5,
+      "page_start": 1,
+      "page_end": 1,
+      "juz_list": [1]
+    },
+    {
+      "number": 2,
+      "name": "البقرة",
+      "name_arabic": "البقرة",
+      "name_english": "Al-Baqarah",
+      "ayahs_count": 286,
+      "revelation_type": "Medinan",
+      "revelation_order": 87,
+      "page_start": 2,
+      "page_end": 49,
+      "juz_list": [1, 2, 3]
+    },
+    {
+      "number": 3,
+      "name": "آل عمران",
+      "name_arabic": "آل عمران",
+      "name_english": "Aal-E-Imran",
+      "ayahs_count": 200,
+      "revelation_type": "Medinan",
+      "revelation_order": 89,
+      "page_start": 50,
+      "page_end": 76,
+      "juz_list": [3, 4]
+    },
+    {
+      "number": 4,
+      "name": "النساء",
+      "name_arabic": "النساء",
+      "name_english": "An-Nisa",
+      "ayahs_count": 176,
+      "revelation_type": "Medinan",
+      "revelation_order": 92,
+      "page_start": 77,
+      "page_end": 106,
+      "juz_list": [4, 5, 6]
+    },
+    {
+      "number": 5,
+      "name": "المائدة",
+      "name_arabic": "المائدة",
+      "name_english": "Al-Ma'idah",
+      "ayahs_count": 120,
+      "revelation_type": "Medinan",
+      "revelation_order": 112,
+      "page_start": 106,
+      "page_end": 127,
+      "juz_list": [6, 7]
+    },
+    {
+      "number": 6,
+      "name": "الأنعام",
+      "name_arabic": "الأنعام",
+      "name_english": "Al-An'am",
+      "ayahs_count": 165,
+      "revelation_type": "Meccan",
+      "revelation_order": 55,
+      "page_start": 128,
+      "page_end": 150,
+      "juz_list": [7, 8]
+    },
+    {
+      "number": 7,
+      "name": "الأعراف",
+      "name_arabic": "الأعراف",
+      "name_english": "Al-A'raf",
+      "ayahs_count": 206,
+      "revelation_type": "Meccan",
+      "revelation_order": 39,
+      "page_start": 151,
+      "page_end": 176,
+      "juz_list": [8, 9]
+    },
+    {
+      "number": 8,
+      "name": "الأنفال",
+      "name_arabic": "الأنفال",
+      "name_english": "Al-Anfal",
+      "ayahs_count": 75,
+      "revelation_type": "Medinan",
+      "revelation_order": 88,
+      "page_start": 177,
+      "page_end": 186,
+      "juz_list": [9, 10]
+    },
+    {
+      "number": 9,
+      "name": "التوبة",
+      "name_arabic": "التوبة",
+      "name_english": "At-Tawbah",
+      "ayahs_count": 129,
+      "revelation_type": "Medinan",
+      "revelation_order": 113,
+      "page_start": 187,
+      "page_end": 207,
+      "juz_list": [10, 11]
+    },
+    {
+      "number": 10,
+      "name": "يونس",
+      "name_arabic": "يونس",
+      "name_english": "Yunus",
+      "ayahs_count": 109,
+      "revelation_type": "Meccan",
+      "revelation_order": 51,
+      "page_start": 208,
+      "page_end": 221,
+      "juz_list": [11]
+    },
+    {
+      "number": 11,
+      "name": "هود",
+      "name_arabic": "هود",
+      "name_english": "Hud",
+      "ayahs_count": 123,
+      "revelation_type": "Meccan",
+      "revelation_order": 52,
+      "page_start": 221,
+      "page_end": 235,
+      "juz_list": [11, 12]
+    },
+    {
+      "number": 12,
+      "name": "يوسف",
+      "name_arabic": "يوسف",
+      "name_english": "Yusuf",
+      "ayahs_count": 111,
+      "revelation_type": "Meccan",
+      "revelation_order": 53,
+      "page_start": 235,
+      "page_end": 248,
+      "juz_list": [12, 13]
+    },
+    {
+      "number": 13,
+      "name": "الرعد",
+      "name_arabic": "الرعد",
+      "name_english": "Ar-Ra'd",
+      "ayahs_count": 43,
+      "revelation_type": "Medinan",
+      "revelation_order": 96,
+      "page_start": 249,
+      "page_end": 255,
+      "juz_list": [13]
+    },
+    {
+      "number": 14,
+      "name": "إبراهيم",
+      "name_arabic": "إبراهيم",
+      "name_english": "Ibrahim",
+      "ayahs_count": 52,
+      "revelation_type": "Meccan",
+      "revelation_order": 72,
+      "page_start": 255,
+      "page_end": 261,
+      "juz_list": [13]
+    },
+    {
+      "number": 15,
+      "name": "الحجر",
+      "name_arabic": "الحجر",
+      "name_english": "Al-Hijr",
+      "ayahs_count": 99,
+      "revelation_type": "Meccan",
+      "revelation_order": 54,
+      "page_start": 262,
+      "page_end": 267,
+      "juz_list": [14]
+    },
+    {
+      "number": 16,
+      "name": "النحل",
+      "name_arabic": "النحل",
+      "name_english": "An-Nahl",
+      "ayahs_count": 128,
+      "revelation_type": "Meccan",
+      "revelation_order": 70,
+      "page_start": 267,
+      "page_end": 281,
+      "juz_list": [14]
+    },
+    {
+      "number": 17,
+      "name": "الإسراء",
+      "name_arabic": "الإسراء",
+      "name_english": "Al-Isra",
+      "ayahs_count": 111,
+      "revelation_type": "Meccan",
+      "revelation_order": 50,
+      "page_start": 282,
+      "page_end": 293,
+      "juz_list": [15]
+    },
+    {
+      "number": 18,
+      "name": "الكهف",
+      "name_arabic": "الكهف",
+      "name_english": "Al-Kahf",
+      "ayahs_count": 110,
+      "revelation_type": "Meccan",
+      "revelation_order": 69,
+      "page_start": 293,
+      "page_end": 304,
+      "juz_list": [15, 16]
+    },
+    {
+      "number": 19,
+      "name": "مريم",
+      "name_arabic": "مريم",
+      "name_english": "Maryam",
+      "ayahs_count": 98,
+      "revelation_type": "Meccan",
+      "revelation_order": 44,
+      "page_start": 305,
+      "page_end": 312,
+      "juz_list": [16]
+    },
+    {
+      "number": 20,
+      "name": "طه",
+      "name_arabic": "طه",
+      "name_english": "Taha",
+      "ayahs_count": 135,
+      "revelation_type": "Meccan",
+      "revelation_order": 45,
+      "page_start": 312,
+      "page_end": 321,
+      "juz_list": [16]
+    },
+    {
+      "number": 21,
+      "name": "الأنبياء",
+      "name_arabic": "الأنبياء",
+      "name_english": "Al-Anbiya",
+      "ayahs_count": 112,
+      "revelation_type": "Meccan",
+      "revelation_order": 73,
+      "page_start": 322,
+      "page_end": 331,
+      "juz_list": [17]
+    },
+    {
+      "number": 22,
+      "name": "الحج",
+      "name_arabic": "الحج",
+      "name_english": "Al-Hajj",
+      "ayahs_count": 78,
+      "revelation_type": "Medinan",
+      "revelation_order": 103,
+      "page_start": 332,
+      "page_end": 341,
+      "juz_list": [17]
+    },
+    {
+      "number": 23,
+      "name": "المؤمنون",
+      "name_arabic": "المؤمنون",
+      "name_english": "Al-Mu'minun",
+      "ayahs_count": 118,
+      "revelation_type": "Meccan",
+      "revelation_order": 74,
+      "page_start": 342,
+      "page_end": 349,
+      "juz_list": [18]
+    },
+    {
+      "number": 24,
+      "name": "النور",
+      "name_arabic": "النور",
+      "name_english": "An-Nur",
+      "ayahs_count": 64,
+      "revelation_type": "Medinan",
+      "revelation_order": 102,
+      "page_start": 350,
+      "page_end": 359,
+      "juz_list": [18]
+    },
+    {
+      "number": 25,
+      "name": "الفرقان",
+      "name_arabic": "الفرقان",
+      "name_english": "Al-Furqan",
+      "ayahs_count": 77,
+      "revelation_type": "Meccan",
+      "revelation_order": 42,
+      "page_start": 359,
+      "page_end": 366,
+      "juz_list": [18, 19]
+    },
+    {
+      "number": 26,
+      "name": "الشعراء",
+      "name_arabic": "الشعراء",
+      "name_english": "Ash-Shu'ara",
+      "ayahs_count": 227,
+      "revelation_type": "Meccan",
+      "revelation_order": 47,
+      "page_start": 367,
+      "page_end": 376,
+      "juz_list": [19]
+    },
+    {
+      "number": 27,
+      "name": "النمل",
+      "name_arabic": "النمل",
+      "name_english": "An-Naml",
+      "ayahs_count": 93,
+      "revelation_type": "Meccan",
+      "revelation_order": 48,
+      "page_start": 377,
+      "page_end": 385,
+      "juz_list": [19, 20]
+    },
+    {
+      "number": 28,
+      "name": "القصص",
+      "name_arabic": "القصص",
+      "name_english": "Al-Qasas",
+      "ayahs_count": 88,
+      "revelation_type": "Meccan",
+      "revelation_order": 49,
+      "page_start": 385,
+      "page_end": 396,
+      "juz_list": [20]
+    },
+    {
+      "number": 29,
+      "name": "العنكبوت",
+      "name_arabic": "العنكبوت",
+      "name_english": "Al-Ankabut",
+      "ayahs_count": 69,
+      "revelation_type": "Meccan",
+      "revelation_order": 85,
+      "page_start": 396,
+      "page_end": 404,
+      "juz_list": [20, 21]
+    },
+    {
+      "number": 30,
+      "name": "الروم",
+      "name_arabic": "الروم",
+      "name_english": "Ar-Rum",
+      "ayahs_count": 60,
+      "revelation_type": "Meccan",
+      "revelation_order": 84,
+      "page_start": 404,
+      "page_end": 410,
+      "juz_list": [21]
+    },
+    {
+      "number": 31,
+      "name": "لقمان",
+      "name_arabic": "لقمان",
+      "name_english": "Luqman",
+      "ayahs_count": 34,
+      "revelation_type": "Meccan",
+      "revelation_order": 57,
+      "page_start": 411,
+      "page_end": 414,
+      "juz_list": [21]
+    },
+    {
+      "number": 32,
+      "name": "السجدة",
+      "name_arabic": "السجدة",
+      "name_english": "As-Sajdah",
+      "ayahs_count": 30,
+      "revelation_type": "Meccan",
+      "revelation_order": 75,
+      "page_start": 415,
+      "page_end": 417,
+      "juz_list": [21]
+    },
+    {
+      "number": 33,
+      "name": "الأحزاب",
+      "name_arabic": "الأحزاب",
+      "name_english": "Al-Ahzab",
+      "ayahs_count": 73,
+      "revelation_type": "Medinan",
+      "revelation_order": 90,
+      "page_start": 418,
+      "page_end": 427,
+      "juz_list": [21, 22]
+    },
+    {
+      "number": 34,
+      "name": "سبأ",
+      "name_arabic": "سبأ",
+      "name_english": "Saba",
+      "ayahs_count": 54,
+      "revelation_type": "Meccan",
+      "revelation_order": 58,
+      "page_start": 428,
+      "page_end": 434,
+      "juz_list": [22]
+    },
+    {
+      "number": 35,
+      "name": "فاطر",
+      "name_arabic": "فاطر",
+      "name_english": "Fatir",
+      "ayahs_count": 45,
+      "revelation_type": "Meccan",
+      "revelation_order": 43,
+      "page_start": 434,
+      "page_end": 440,
+      "juz_list": [22]
+    },
+    {
+      "number": 36,
+      "name": "يس",
+      "name_arabic": "يس",
+      "name_english": "Ya-Sin",
+      "ayahs_count": 83,
+      "revelation_type": "Meccan",
+      "revelation_order": 41,
+      "page_start": 440,
+      "page_end": 445,
+      "juz_list": [22, 23]
+    },
+    {
+      "number": 37,
+      "name": "الصافات",
+      "name_arabic": "الصافات",
+      "name_english": "As-Saffat",
+      "ayahs_count": 182,
+      "revelation_type": "Meccan",
+      "revelation_order": 56,
+      "page_start": 446,
+      "page_end": 452,
+      "juz_list": [23]
+    },
+    {
+      "number": 38,
+      "name": "ص",
+      "name_arabic": "ص",
+      "name_english": "Sad",
+      "ayahs_count": 88,
+      "revelation_type": "Meccan",
+      "revelation_order": 38,
+      "page_start": 453,
+      "page_end": 458,
+      "juz_list": [23]
+    },
+    {
+      "number": 39,
+      "name": "الزمر",
+      "name_arabic": "الزمر",
+      "name_english": "Az-Zumar",
+      "ayahs_count": 75,
+      "revelation_type": "Meccan",
+      "revelation_order": 59,
+      "page_start": 458,
+      "page_end": 467,
+      "juz_list": [23, 24]
+    },
+    {
+      "number": 40,
+      "name": "غافر",
+      "name_arabic": "غافر",
+      "name_english": "Ghafir",
+      "ayahs_count": 85,
+      "revelation_type": "Meccan",
+      "revelation_order": 60,
+      "page_start": 467,
+      "page_end": 476,
+      "juz_list": [24]
+    },
+    {
+      "number": 41,
+      "name": "فصلت",
+      "name_arabic": "فصلت",
+      "name_english": "Fussilat",
+      "ayahs_count": 54,
+      "revelation_type": "Meccan",
+      "revelation_order": 61,
+      "page_start": 477,
+      "page_end": 482,
+      "juz_list": [24, 25]
+    },
+    {
+      "number": 42,
+      "name": "الشورى",
+      "name_arabic": "الشورى",
+      "name_english": "Ash-Shura",
+      "ayahs_count": 53,
+      "revelation_type": "Meccan",
+      "revelation_order": 62,
+      "page_start": 483,
+      "page_end": 489,
+      "juz_list": [25]
+    },
+    {
+      "number": 43,
+      "name": "الزخرف",
+      "name_arabic": "الزخرف",
+      "name_english": "Az-Zukhruf",
+      "ayahs_count": 89,
+      "revelation_type": "Meccan",
+      "revelation_order": 63,
+      "page_start": 489,
+      "page_end": 495,
+      "juz_list": [25]
+    },
+    {
+      "number": 44,
+      "name": "الدخان",
+      "name_arabic": "الدخان",
+      "name_english": "Ad-Dukhan",
+      "ayahs_count": 59,
+      "revelation_type": "Meccan",
+      "revelation_order": 64,
+      "page_start": 496,
+      "page_end": 498,
+      "juz_list": [25]
+    },
+    {
+      "number": 45,
+      "name": "الجاثية",
+      "name_arabic": "الجاثية",
+      "name_english": "Al-Jathiyah",
+      "ayahs_count": 37,
+      "revelation_type": "Meccan",
+      "revelation_order": 65,
+      "page_start": 499,
+      "page_end": 502,
+      "juz_list": [25]
+    },
+    {
+      "number": 46,
+      "name": "الأحقاف",
+      "name_arabic": "الأحقاف",
+      "name_english": "Al-Ahqaf",
+      "ayahs_count": 35,
+      "revelation_type": "Meccan",
+      "revelation_order": 66,
+      "page_start": 502,
+      "page_end": 506,
+      "juz_list": [26]
+    },
+    {
+      "number": 47,
+      "name": "محمد",
+      "name_arabic": "محمد",
+      "name_english": "Muhammad",
+      "ayahs_count": 38,
+      "revelation_type": "Medinan",
+      "revelation_order": 95,
+      "page_start": 507,
+      "page_end": 510,
+      "juz_list": [26]
+    },
+    {
+      "number": 48,
+      "name": "الفتح",
+      "name_arabic": "الفتح",
+      "name_english": "Al-Fath",
+      "ayahs_count": 29,
+      "revelation_type": "Medinan",
+      "revelation_order": 111,
+      "page_start": 511,
+      "page_end": 515,
+      "juz_list": [26]
+    },
+    {
+      "number": 49,
+      "name": "الحجرات",
+      "name_arabic": "الحجرات",
+      "name_english": "Al-Hujurat",
+      "ayahs_count": 18,
+      "revelation_type": "Medinan",
+      "revelation_order": 106,
+      "page_start": 515,
+      "page_end": 517,
+      "juz_list": [26]
+    },
+    {
+      "number": 50,
+      "name": "ق",
+      "name_arabic": "ق",
+      "name_english": "Qaf",
+      "ayahs_count": 45,
+      "revelation_type": "Meccan",
+      "revelation_order": 34,
+      "page_start": 518,
+      "page_end": 520,
+      "juz_list": [26]
+    },
+    {
+      "number": 51,
+      "name": "الذاريات",
+      "name_arabic": "الذاريات",
+      "name_english": "Adh-Dhariyat",
+      "ayahs_count": 60,
+      "revelation_type": "Meccan",
+      "revelation_order": 67,
+      "page_start": 520,
+      "page_end": 523,
+      "juz_list": [26, 27]
+    },
+    {
+      "number": 52,
+      "name": "الطور",
+      "name_arabic": "الطور",
+      "name_english": "At-Tur",
+      "ayahs_count": 49,
+      "revelation_type": "Meccan",
+      "revelation_order": 76,
+      "page_start": 523,
+      "page_end": 525,
+      "juz_list": [27]
+    },
+    {
+      "number": 53,
+      "name": "النجم",
+      "name_arabic": "النجم",
+      "name_english": "An-Najm",
+      "ayahs_count": 62,
+      "revelation_type": "Meccan",
+      "revelation_order": 23,
+      "page_start": 526,
+      "page_end": 528,
+      "juz_list": [27]
+    },
+    {
+      "number": 54,
+      "name": "القمر",
+      "name_arabic": "القمر",
+      "name_english": "Al-Qamar",
+      "ayahs_count": 55,
+      "revelation_type": "Meccan",
+      "revelation_order": 37,
+      "page_start": 528,
+      "page_end": 531,
+      "juz_list": [27]
+    },
+    {
+      "number": 55,
+      "name": "الرحمن",
+      "name_arabic": "الرحمن",
+      "name_english": "Ar-Rahman",
+      "ayahs_count": 78,
+      "revelation_type": "Medinan",
+      "revelation_order": 97,
+      "page_start": 531,
+      "page_end": 534,
+      "juz_list": [27]
+    },
+    {
+      "number": 56,
+      "name": "الواقعة",
+      "name_arabic": "الواقعة",
+      "name_english": "Al-Waqi'ah",
+      "ayahs_count": 96,
+      "revelation_type": "Meccan",
+      "revelation_order": 46,
+      "page_start": 534,
+      "page_end": 537,
+      "juz_list": [27]
+    },
+    {
+      "number": 57,
+      "name": "الحديد",
+      "name_arabic": "الحديد",
+      "name_english": "Al-Hadid",
+      "ayahs_count": 29,
+      "revelation_type": "Medinan",
+      "revelation_order": 94,
+      "page_start": 537,
+      "page_end": 541,
+      "juz_list": [27]
+    },
+    {
+      "number": 58,
+      "name": "المجادلة",
+      "name_arabic": "المجادلة",
+      "name_english": "Al-Mujadila",
+      "ayahs_count": 22,
+      "revelation_type": "Medinan",
+      "revelation_order": 105,
+      "page_start": 542,
+      "page_end": 545,
+      "juz_list": [28]
+    },
+    {
+      "number": 59,
+      "name": "الحشر",
+      "name_arabic": "الحشر",
+      "name_english": "Al-Hashr",
+      "ayahs_count": 24,
+      "revelation_type": "Medinan",
+      "revelation_order": 101,
+      "page_start": 545,
+      "page_end": 548,
+      "juz_list": [28]
+    },
+    {
+      "number": 60,
+      "name": "الممتحنة",
+      "name_arabic": "الممتحنة",
+      "name_english": "Al-Mumtahanah",
+      "ayahs_count": 13,
+      "revelation_type": "Medinan",
+      "revelation_order": 91,
+      "page_start": 549,
+      "page_end": 551,
+      "juz_list": [28]
+    },
+    {
+      "number": 61,
+      "name": "الصف",
+      "name_arabic": "الصف",
+      "name_english": "As-Saf",
+      "ayahs_count": 14,
+      "revelation_type": "Medinan",
+      "revelation_order": 109,
+      "page_start": 551,
+      "page_end": 552,
+      "juz_list": [28]
+    },
+    {
+      "number": 62,
+      "name": "الجمعة",
+      "name_arabic": "الجمعة",
+      "name_english": "Al-Jumu'ah",
+      "ayahs_count": 11,
+      "revelation_type": "Medinan",
+      "revelation_order": 110,
+      "page_start": 553,
+      "page_end": 554,
+      "juz_list": [28]
+    },
+    {
+      "number": 63,
+      "name": "المنافقون",
+      "name_arabic": "المنافقون",
+      "name_english": "Al-Munafiqun",
+      "ayahs_count": 11,
+      "revelation_type": "Medinan",
+      "revelation_order": 104,
+      "page_start": 554,
+      "page_end": 555,
+      "juz_list": [28]
+    },
+    {
+      "number": 64,
+      "name": "التغابن",
+      "name_arabic": "التغابن",
+      "name_english": "At-Taghabun",
+      "ayahs_count": 18,
+      "revelation_type": "Medinan",
+      "revelation_order": 108,
+      "page_start": 556,
+      "page_end": 557,
+      "juz_list": [28]
+    },
+    {
+      "number": 65,
+      "name": "الطلاق",
+      "name_arabic": "الطلاق",
+      "name_english": "At-Talaq",
+      "ayahs_count": 12,
+      "revelation_type": "Medinan",
+      "revelation_order": 99,
+      "page_start": 558,
+      "page_end": 559,
+      "juz_list": [28]
+    },
+    {
+      "number": 66,
+      "name": "التحريم",
+      "name_arabic": "التحريم",
+      "name_english": "At-Tahrim",
+      "ayahs_count": 12,
+      "revelation_type": "Medinan",
+      "revelation_order": 107,
+      "page_start": 560,
+      "page_end": 561,
+      "juz_list": [28]
+    },
+    {
+      "number": 67,
+      "name": "الملك",
+      "name_arabic": "الملك",
+      "name_english": "Al-Mulk",
+      "ayahs_count": 30,
+      "revelation_type": "Meccan",
+      "revelation_order": 77,
+      "page_start": 562,
+      "page_end": 564,
+      "juz_list": [29]
+    },
+    {
+      "number": 68,
+      "name": "القلم",
+      "name_arabic": "القلم",
+      "name_english": "Al-Qalam",
+      "ayahs_count": 52,
+      "revelation_type": "Meccan",
+      "revelation_order": 2,
+      "page_start": 564,
+      "page_end": 566,
+      "juz_list": [29]
+    },
+    {
+      "number": 69,
+      "name": "الحاقة",
+      "name_arabic": "الحاقة",
+      "name_english": "Al-Haqqah",
+      "ayahs_count": 52,
+      "revelation_type": "Meccan",
+      "revelation_order": 78,
+      "page_start": 567,
+      "page_end": 569,
+      "juz_list": [29]
+    },
+    {
+      "number": 70,
+      "name": "المعارج",
+      "name_arabic": "المعارج",
+      "name_english": "Al-Ma'arij",
+      "ayahs_count": 44,
+      "revelation_type": "Meccan",
+      "revelation_order": 79,
+      "page_start": 569,
+      "page_end": 570,
+      "juz_list": [29]
+    },
+    {
+      "number": 71,
+      "name": "نوح",
+      "name_arabic": "نوح",
+      "name_english": "Nuh",
+      "ayahs_count": 28,
+      "revelation_type": "Meccan",
+      "revelation_order": 71,
+      "page_start": 571,
+      "page_end": 572,
+      "juz_list": [29]
+    },
+    {
+      "number": 72,
+      "name": "الجن",
+      "name_arabic": "الجن",
+      "name_english": "Al-Jinn",
+      "ayahs_count": 28,
+      "revelation_type": "Meccan",
+      "revelation_order": 40,
+      "page_start": 572,
+      "page_end": 574,
+      "juz_list": [29]
+    },
+    {
+      "number": 73,
+      "name": "المزمل",
+      "name_arabic": "المزمل",
+      "name_english": "Al-Muzzammil",
+      "ayahs_count": 20,
+      "revelation_type": "Meccan",
+      "revelation_order": 3,
+      "page_start": 574,
+      "page_end": 575,
+      "juz_list": [29]
+    },
+    {
+      "number": 74,
+      "name": "المدثر",
+      "name_arabic": "المدثر",
+      "name_english": "Al-Muddaththir",
+      "ayahs_count": 56,
+      "revelation_type": "Meccan",
+      "revelation_order": 4,
+      "page_start": 575,
+      "page_end": 577,
+      "juz_list": [29]
+    },
+    {
+      "number": 75,
+      "name": "القيامة",
+      "name_arabic": "القيامة",
+      "name_english": "Al-Qiyamah",
+      "ayahs_count": 40,
+      "revelation_type": "Meccan",
+      "revelation_order": 31,
+      "page_start": 577,
+      "page_end": 578,
+      "juz_list": [29]
+    },
+    {
+      "number": 76,
+      "name": "الإنسان",
+      "name_arabic": "الإنسان",
+      "name_english": "Al-Insan",
+      "ayahs_count": 31,
+      "revelation_type": "Medinan",
+      "revelation_order": 98,
+      "page_start": 578,
+      "page_end": 580,
+      "juz_list": [29]
+    },
+    {
+      "number": 77,
+      "name": "المرسلات",
+      "name_arabic": "المرسلات",
+      "name_english": "Al-Mursalat",
+      "ayahs_count": 50,
+      "revelation_type": "Meccan",
+      "revelation_order": 33,
+      "page_start": 580,
+      "page_end": 581,
+      "juz_list": [29]
+    },
+    {
+      "number": 78,
+      "name": "النبأ",
+      "name_arabic": "النبأ",
+      "name_english": "An-Naba",
+      "ayahs_count": 40,
+      "revelation_type": "Meccan",
+      "revelation_order": 80,
+      "page_start": 582,
+      "page_end": 583,
+      "juz_list": [30]
+    },
+    {
+      "number": 79,
+      "name": "النازعات",
+      "name_arabic": "النازعات",
+      "name_english": "An-Nazi'at",
+      "ayahs_count": 46,
+      "revelation_type": "Meccan",
+      "revelation_order": 81,
+      "page_start": 583,
+      "page_end": 584,
+      "juz_list": [30]
+    },
+    {
+      "number": 80,
+      "name": "عبس",
+      "name_arabic": "عبس",
+      "name_english": "Abasa",
+      "ayahs_count": 42,
+      "revelation_type": "Meccan",
+      "revelation_order": 24,
+      "page_start": 585,
+      "page_end": 585,
+      "juz_list": [30]
+    },
+    {
+      "number": 81,
+      "name": "التكوير",
+      "name_arabic": "التكوير",
+      "name_english": "At-Takwir",
+      "ayahs_count": 29,
+      "revelation_type": "Meccan",
+      "revelation_order": 7,
+      "page_start": 586,
+      "page_end": 586,
+      "juz_list": [30]
+    },
+    {
+      "number": 82,
+      "name": "الانفطار",
+      "name_arabic": "الانفطار",
+      "name_english": "Al-Infitar",
+      "ayahs_count": 19,
+      "revelation_type": "Meccan",
+      "revelation_order": 82,
+      "page_start": 587,
+      "page_end": 587,
+      "juz_list": [30]
+    },
+    {
+      "number": 83,
+      "name": "المطففين",
+      "name_arabic": "المطففين",
+      "name_english": "Al-Mutaffifin",
+      "ayahs_count": 36,
+      "revelation_type": "Meccan",
+      "revelation_order": 86,
+      "page_start": 587,
+      "page_end": 589,
+      "juz_list": [30]
+    },
+    {
+      "number": 84,
+      "name": "الانشقاق",
+      "name_arabic": "الانشقاق",
+      "name_english": "Al-Inshiqaq",
+      "ayahs_count": 25,
+      "revelation_type": "Meccan",
+      "revelation_order": 83,
+      "page_start": 589,
+      "page_end": 590,
+      "juz_list": [30]
+    },
+    {
+      "number": 85,
+      "name": "البروج",
+      "name_arabic": "البروج",
+      "name_english": "Al-Buruj",
+      "ayahs_count": 22,
+      "revelation_type": "Meccan",
+      "revelation_order": 27,
+      "page_start": 590,
+      "page_end": 591,
+      "juz_list": [30]
+    },
+    {
+      "number": 86,
+      "name": "الطارق",
+      "name_arabic": "الطارق",
+      "name_english": "At-Tariq",
+      "ayahs_count": 17,
+      "revelation_type": "Meccan",
+      "revelation_order": 36,
+      "page_start": 591,
+      "page_end": 591,
+      "juz_list": [30]
+    },
+    {
+      "number": 87,
+      "name": "الأعلى",
+      "name_arabic": "الأعلى",
+      "name_english": "Al-A'la",
+      "ayahs_count": 19,
+      "revelation_type": "Meccan",
+      "revelation_order": 8,
+      "page_start": 591,
+      "page_end": 592,
+      "juz_list": [30]
+    },
+    {
+      "number": 88,
+      "name": "الغاشية",
+      "name_arabic": "الغاشية",
+      "name_english": "Al-Ghashiyah",
+      "ayahs_count": 26,
+      "revelation_type": "Meccan",
+      "revelation_order": 68,
+      "page_start": 592,
+      "page_end": 593,
+      "juz_list": [30]
+    },
+    {
+      "number": 89,
+      "name": "الفجر",
+      "name_arabic": "الفجر",
+      "name_english": "Al-Fajr",
+      "ayahs_count": 30,
+      "revelation_type": "Meccan",
+      "revelation_order": 10,
+      "page_start": 593,
+      "page_end": 594,
+      "juz_list": [30]
+    },
+    {
+      "number": 90,
+      "name": "البلد",
+      "name_arabic": "البلد",
+      "name_english": "Al-Balad",
+      "ayahs_count": 20,
+      "revelation_type": "Meccan",
+      "revelation_order": 35,
+      "page_start": 594,
+      "page_end": 595,
+      "juz_list": [30]
+    },
+    {
+      "number": 91,
+      "name": "الشمس",
+      "name_arabic": "الشمس",
+      "name_english": "Ash-Shams",
+      "ayahs_count": 15,
+      "revelation_type": "Meccan",
+      "revelation_order": 26,
+      "page_start": 595,
+      "page_end": 595,
+      "juz_list": [30]
+    },
+    {
+      "number": 92,
+      "name": "الليل",
+      "name_arabic": "الليل",
+      "name_english": "Al-Layl",
+      "ayahs_count": 21,
+      "revelation_type": "Meccan",
+      "revelation_order": 9,
+      "page_start": 596,
+      "page_end": 596,
+      "juz_list": [30]
+    },
+    {
+      "number": 93,
+      "name": "الضحى",
+      "name_arabic": "الضحى",
+      "name_english": "Ad-Duha",
+      "ayahs_count": 11,
+      "revelation_type": "Meccan",
+      "revelation_order": 11,
+      "page_start": 596,
+      "page_end": 597,
+      "juz_list": [30]
+    },
+    {
+      "number": 94,
+      "name": "الشرح",
+      "name_arabic": "الشرح",
+      "name_english": "Ash-Sharh",
+      "ayahs_count": 8,
+      "revelation_type": "Meccan",
+      "revelation_order": 12,
+      "page_start": 597,
+      "page_end": 597,
+      "juz_list": [30]
+    },
+    {
+      "number": 95,
+      "name": "التين",
+      "name_arabic": "التين",
+      "name_english": "At-Tin",
+      "ayahs_count": 8,
+      "revelation_type": "Meccan",
+      "revelation_order": 28,
+      "page_start": 597,
+      "page_end": 598,
+      "juz_list": [30]
+    },
+    {
+      "number": 96,
+      "name": "العلق",
+      "name_arabic": "العلق",
+      "name_english": "Al-Alaq",
+      "ayahs_count": 19,
+      "revelation_type": "Meccan",
+      "revelation_order": 1,
+      "page_start": 597,
+      "page_end": 599,
+      "juz_list": [30]
+    },
+    {
+      "number": 97,
+      "name": "القدر",
+      "name_arabic": "القدر",
+      "name_english": "Al-Qadr",
+      "ayahs_count": 5,
+      "revelation_type": "Meccan",
+      "revelation_order": 25,
+      "page_start": 598,
+      "page_end": 598,
+      "juz_list": [30]
+    },
+    {
+      "number": 98,
+      "name": "البينة",
+      "name_arabic": "البينة",
+      "name_english": "Al-Bayyinah",
+      "ayahs_count": 8,
+      "revelation_type": "Medinan",
+      "revelation_order": 100,
+      "page_start": 599,
+      "page_end": 599,
+      "juz_list": [30]
+    },
+    {
+      "number": 99,
+      "name": "الزلزلة",
+      "name_arabic": "الزلزلة",
+      "name_english": "Az-Zalzalah",
+      "ayahs_count": 8,
+      "revelation_type": "Medinan",
+      "revelation_order": 93,
+      "page_start": 599,
+      "page_end": 600,
+      "juz_list": [30]
+    },
+    {
+      "number": 100,
+      "name": "العاديات",
+      "name_arabic": "العاديات",
+      "name_english": "Al-Adiyat",
+      "ayahs_count": 11,
+      "revelation_type": "Meccan",
+      "revelation_order": 14,
+      "page_start": 600,
+      "page_end": 600,
+      "juz_list": [30]
+    },
+    {
+      "number": 101,
+      "name": "القارعة",
+      "name_arabic": "القارعة",
+      "name_english": "Al-Qari'ah",
+      "ayahs_count": 11,
+      "revelation_type": "Meccan",
+      "revelation_order": 30,
+      "page_start": 600,
+      "page_end": 601,
+      "juz_list": [30]
+    },
+    {
+      "number": 102,
+      "name": "التكاثر",
+      "name_arabic": "التكاثر",
+      "name_english": "At-Takathur",
+      "ayahs_count": 8,
+      "revelation_type": "Meccan",
+      "revelation_order": 16,
+      "page_start": 601,
+      "page_end": 601,
+      "juz_list": [30]
+    },
+    {
+      "number": 103,
+      "name": "العصر",
+      "name_arabic": "العصر",
+      "name_english": "Al-Asr",
+      "ayahs_count": 3,
+      "revelation_type": "Meccan",
+      "revelation_order": 13,
+      "page_start": 601,
+      "page_end": 601,
+      "juz_list": [30]
+    },
+    {
+      "number": 104,
+      "name": "الهمزة",
+      "name_arabic": "الهمزة",
+      "name_english": "Al-Humazah",
+      "ayahs_count": 9,
+      "revelation_type": "Meccan",
+      "revelation_order": 32,
+      "page_start": 601,
+      "page_end": 602,
+      "juz_list": [30]
+    },
+    {
+      "number": 105,
+      "name": "الفيل",
+      "name_arabic": "الفيل",
+      "name_english": "Al-Fil",
+      "ayahs_count": 5,
+      "revelation_type": "Meccan",
+      "revelation_order": 19,
+      "page_start": 601,
+      "page_end": 602,
+      "juz_list": [30]
+    },
+    {
+      "number": 106,
+      "name": "قريش",
+      "name_arabic": "قريش",
+      "name_english": "Quraysh",
+      "ayahs_count": 4,
+      "revelation_type": "Meccan",
+      "revelation_order": 29,
+      "page_start": 602,
+      "page_end": 602,
+      "juz_list": [30]
+    },
+    {
+      "number": 107,
+      "name": "الماعون",
+      "name_arabic": "الماعون",
+      "name_english": "Al-Ma'un",
+      "ayahs_count": 7,
+      "revelation_type": "Meccan",
+      "revelation_order": 17,
+      "page_start": 602,
+      "page_end": 602,
+      "juz_list": [30]
+    },
+    {
+      "number": 108,
+      "name": "الكوثر",
+      "name_arabic": "الكوثر",
+      "name_english": "Al-Kawthar",
+      "ayahs_count": 3,
+      "revelation_type": "Meccan",
+      "revelation_order": 15,
+      "page_start": 602,
+      "page_end": 602,
+      "juz_list": [30]
+    },
+    {
+      "number": 109,
+      "name": "الكافرون",
+      "name_arabic": "الكافرون",
+      "name_english": "Al-Kafirun",
+      "ayahs_count": 6,
+      "revelation_type": "Meccan",
+      "revelation_order": 18,
+      "page_start": 603,
+      "page_end": 603,
+      "juz_list": [30]
+    },
+    {
+      "number": 110,
+      "name": "النصر",
+      "name_arabic": "النصر",
+      "name_english": "An-Nasr",
+      "ayahs_count": 3,
+      "revelation_type": "Medinan",
+      "revelation_order": 114,
+      "page_start": 603,
+      "page_end": 603,
+      "juz_list": [30]
+    },
+    {
+      "number": 111,
+      "name": "المسد",
+      "name_arabic": "المسد",
+      "name_english": "Al-Masad",
+      "ayahs_count": 5,
+      "revelation_type": "Meccan",
+      "revelation_order": 6,
+      "page_start": 603,
+      "page_end": 603,
+      "juz_list": [30]
+    },
+    {
+      "number": 112,
+      "name": "الإخلاص",
+      "name_arabic": "الإخلاص",
+      "name_english": "Al-Ikhlas",
+      "ayahs_count": 4,
+      "revelation_type": "Meccan",
+      "revelation_order": 22,
+      "page_start": 604,
+      "page_end": 604,
+      "juz_list": [30]
+    },
+    {
+      "number": 113,
+      "name": "الفلق",
+      "name_arabic": "الفلق",
+      "name_english": "Al-Falaq",
+      "ayahs_count": 5,
+      "revelation_type": "Meccan",
+      "revelation_order": 20,
+      "page_start": 604,
+      "page_end": 604,
+      "juz_list": [30]
+    },
+    {
+      "number": 114,
+      "name": "الناس",
+      "name_arabic": "الناس",
+      "name_english": "An-Nas",
+      "ayahs_count": 6,
+      "revelation_type": "Meccan",
+      "revelation_order": 21,
+      "page_start": 604,
+      "page_end": 604,
+      "juz_list": [30]
+    }
+  ],
+  "juz": [
+    {
+      "number": 1,
+      "name_arabic": "آلم",
+      "name_english": "Juz 1",
+      "page_start": 1,
+      "page_end": 21,
+      "surahs": [
+        { "surah_number": 1, "ayah_start": 1, "ayah_end": 7 },
+        { "surah_number": 2, "ayah_start": 1, "ayah_end": 141 }
+      ]
+    },
+    {
+      "number": 2,
+      "name_arabic": "سَيَقُولُ",
+      "name_english": "Juz 2",
+      "page_start": 22,
+      "page_end": 41,
+      "surahs": [
+        { "surah_number": 2, "ayah_start": 142, "ayah_end": 252 }
+      ]
+    },
+    {
+      "number": 3,
+      "name_arabic": "تِلْكَ الرُّسُلُ",
+      "name_english": "Juz 3",
+      "page_start": 42,
+      "page_end": 61,
+      "surahs": [
+        { "surah_number": 2, "ayah_start": 253, "ayah_end": 286 },
+        { "surah_number": 3, "ayah_start": 1, "ayah_end": 92 }
+      ]
+    },
+    {
+      "number": 4,
+      "name_arabic": "لَن تَنَالُوا",
+      "name_english": "Juz 4",
+      "page_start": 62,
+      "page_end": 81,
+      "surahs": [
+        { "surah_number": 3, "ayah_start": 93, "ayah_end": 200 },
+        { "surah_number": 4, "ayah_start": 1, "ayah_end": 23 }
+      ]
+    },
+    {
+      "number": 5,
+      "name_arabic": "وَالْمُحْصَنَاتُ",
+      "name_english": "Juz 5",
+      "page_start": 82,
+      "page_end": 101,
+      "surahs": [
+        { "surah_number": 4, "ayah_start": 24, "ayah_end": 147 }
+      ]
+    },
+    {
+      "number": 6,
+      "name_arabic": "لَا يُحِبُّ اللَّهُ",
+      "name_english": "Juz 6",
+      "page_start": 102,
+      "page_end": 121,
+      "surahs": [
+        { "surah_number": 4, "ayah_start": 148, "ayah_end": 176 },
+        { "surah_number": 5, "ayah_start": 1, "ayah_end": 81 }
+      ]
+    },
+    {
+      "number": 7,
+      "name_arabic": "وَإِذَا سَمِعُوا",
+      "name_english": "Juz 7",
+      "page_start": 122,
+      "page_end": 141,
+      "surahs": [
+        { "surah_number": 5, "ayah_start": 82, "ayah_end": 120 },
+        { "surah_number": 6, "ayah_start": 1, "ayah_end": 110 }
+      ]
+    },
+    {
+      "number": 8,
+      "name_arabic": "وَلَوْ أَنَّنَا",
+      "name_english": "Juz 8",
+      "page_start": 142,
+      "page_end": 161,
+      "surahs": [
+        { "surah_number": 6, "ayah_start": 111, "ayah_end": 165 },
+        { "surah_number": 7, "ayah_start": 1, "ayah_end": 87 }
+      ]
+    },
+    {
+      "number": 9,
+      "name_arabic": "قَالَ الْمَلَأُ",
+      "name_english": "Juz 9",
+      "page_start": 162,
+      "page_end": 181,
+      "surahs": [
+        { "surah_number": 7, "ayah_start": 88, "ayah_end": 206 },
+        { "surah_number": 8, "ayah_start": 1, "ayah_end": 40 }
+      ]
+    },
+    {
+      "number": 10,
+      "name_arabic": "وَاعْلَمُوا",
+      "name_english": "Juz 10",
+      "page_start": 182,
+      "page_end": 201,
+      "surahs": [
+        { "surah_number": 8, "ayah_start": 41, "ayah_end": 75 },
+        { "surah_number": 9, "ayah_start": 1, "ayah_end": 92 }
+      ]
+    },
+    {
+      "number": 11,
+      "name_arabic": "يَعْتَذِرُونَ",
+      "name_english": "Juz 11",
+      "page_start": 202,
+      "page_end": 221,
+      "surahs": [
+        { "surah_number": 9, "ayah_start": 93, "ayah_end": 129 },
+        { "surah_number": 10, "ayah_start": 1, "ayah_end": 109 },
+        { "surah_number": 11, "ayah_start": 1, "ayah_end": 5 }
+      ]
+    },
+    {
+      "number": 12,
+      "name_arabic": "وَمَا مِن دَابَّةٍ",
+      "name_english": "Juz 12",
+      "page_start": 222,
+      "page_end": 241,
+      "surahs": [
+        { "surah_number": 11, "ayah_start": 6, "ayah_end": 123 },
+        { "surah_number": 12, "ayah_start": 1, "ayah_end": 52 }
+      ]
+    },
+    {
+      "number": 13,
+      "name_arabic": "وَمَا أُبَرِّئُ",
+      "name_english": "Juz 13",
+      "page_start": 242,
+      "page_end": 261,
+      "surahs": [
+        { "surah_number": 12, "ayah_start": 53, "ayah_end": 111 },
+        { "surah_number": 13, "ayah_start": 1, "ayah_end": 43 },
+        { "surah_number": 14, "ayah_start": 1, "ayah_end": 52 }
+      ]
+    },
+    {
+      "number": 14,
+      "name_arabic": "رُبَمَا",
+      "name_english": "Juz 14",
+      "page_start": 262,
+      "page_end": 281,
+      "surahs": [
+        { "surah_number": 15, "ayah_start": 1, "ayah_end": 99 },
+        { "surah_number": 16, "ayah_start": 1, "ayah_end": 128 }
+      ]
+    },
+    {
+      "number": 15,
+      "name_arabic": "سُبْحَانَ الَّذِي",
+      "name_english": "Juz 15",
+      "page_start": 282,
+      "page_end": 301,
+      "surahs": [
+        { "surah_number": 17, "ayah_start": 1, "ayah_end": 111 },
+        { "surah_number": 18, "ayah_start": 1, "ayah_end": 74 }
+      ]
+    },
+    {
+      "number": 16,
+      "name_arabic": "قَالَ أَلَمْ",
+      "name_english": "Juz 16",
+      "page_start": 302,
+      "page_end": 321,
+      "surahs": [
+        { "surah_number": 18, "ayah_start": 75, "ayah_end": 110 },
+        { "surah_number": 19, "ayah_start": 1, "ayah_end": 98 },
+        { "surah_number": 20, "ayah_start": 1, "ayah_end": 135 }
+      ]
+    },
+    {
+      "number": 17,
+      "name_arabic": "اقْتَرَبَ",
+      "name_english": "Juz 17",
+      "page_start": 322,
+      "page_end": 341,
+      "surahs": [
+        { "surah_number": 21, "ayah_start": 1, "ayah_end": 112 },
+        { "surah_number": 22, "ayah_start": 1, "ayah_end": 78 }
+      ]
+    },
+    {
+      "number": 18,
+      "name_arabic": "قَدْ أَفْلَحَ",
+      "name_english": "Juz 18",
+      "page_start": 342,
+      "page_end": 361,
+      "surahs": [
+        { "surah_number": 23, "ayah_start": 1, "ayah_end": 118 },
+        { "surah_number": 24, "ayah_start": 1, "ayah_end": 64 },
+        { "surah_number": 25, "ayah_start": 1, "ayah_end": 20 }
+      ]
+    },
+    {
+      "number": 19,
+      "name_arabic": "وَقَالَ الَّذِينَ",
+      "name_english": "Juz 19",
+      "page_start": 362,
+      "page_end": 381,
+      "surahs": [
+        { "surah_number": 25, "ayah_start": 21, "ayah_end": 77 },
+        { "surah_number": 26, "ayah_start": 1, "ayah_end": 227 },
+        { "surah_number": 27, "ayah_start": 1, "ayah_end": 55 }
+      ]
+    },
+    {
+      "number": 20,
+      "name_arabic": "أَمَّنْ خَلَقَ",
+      "name_english": "Juz 20",
+      "page_start": 382,
+      "page_end": 401,
+      "surahs": [
+        { "surah_number": 27, "ayah_start": 56, "ayah_end": 93 },
+        { "surah_number": 28, "ayah_start": 1, "ayah_end": 88 },
+        { "surah_number": 29, "ayah_start": 1, "ayah_end": 45 }
+      ]
+    },
+    {
+      "number": 21,
+      "name_arabic": "اتْلُ مَا أُوحِيَ",
+      "name_english": "Juz 21",
+      "page_start": 402,
+      "page_end": 421,
+      "surahs": [
+        { "surah_number": 29, "ayah_start": 46, "ayah_end": 69 },
+        { "surah_number": 30, "ayah_start": 1, "ayah_end": 60 },
+        { "surah_number": 31, "ayah_start": 1, "ayah_end": 34 },
+        { "surah_number": 32, "ayah_start": 1, "ayah_end": 30 },
+        { "surah_number": 33, "ayah_start": 1, "ayah_end": 30 }
+      ]
+    },
+    {
+      "number": 22,
+      "name_arabic": "وَمَن يَقْنُتْ",
+      "name_english": "Juz 22",
+      "page_start": 422,
+      "page_end": 441,
+      "surahs": [
+        { "surah_number": 33, "ayah_start": 31, "ayah_end": 73 },
+        { "surah_number": 34, "ayah_start": 1, "ayah_end": 54 },
+        { "surah_number": 35, "ayah_start": 1, "ayah_end": 45 },
+        { "surah_number": 36, "ayah_start": 1, "ayah_end": 27 }
+      ]
+    },
+    {
+      "number": 23,
+      "name_arabic": "وَمَا لِيَ",
+      "name_english": "Juz 23",
+      "page_start": 442,
+      "page_end": 461,
+      "surahs": [
+        { "surah_number": 36, "ayah_start": 28, "ayah_end": 83 },
+        { "surah_number": 37, "ayah_start": 1, "ayah_end": 182 },
+        { "surah_number": 38, "ayah_start": 1, "ayah_end": 88 },
+        { "surah_number": 39, "ayah_start": 1, "ayah_end": 31 }
+      ]
+    },
+    {
+      "number": 24,
+      "name_arabic": "فَمَن أَظْلَمُ",
+      "name_english": "Juz 24",
+      "page_start": 462,
+      "page_end": 481,
+      "surahs": [
+        { "surah_number": 39, "ayah_start": 32, "ayah_end": 75 },
+        { "surah_number": 40, "ayah_start": 1, "ayah_end": 85 },
+        { "surah_number": 41, "ayah_start": 1, "ayah_end": 46 }
+      ]
+    },
+    {
+      "number": 25,
+      "name_arabic": "إِلَيْهِ يُرَدُّ",
+      "name_english": "Juz 25",
+      "page_start": 482,
+      "page_end": 501,
+      "surahs": [
+        { "surah_number": 41, "ayah_start": 47, "ayah_end": 54 },
+        { "surah_number": 42, "ayah_start": 1, "ayah_end": 53 },
+        { "surah_number": 43, "ayah_start": 1, "ayah_end": 89 },
+        { "surah_number": 44, "ayah_start": 1, "ayah_end": 59 },
+        { "surah_number": 45, "ayah_start": 1, "ayah_end": 37 }
+      ]
+    },
+    {
+      "number": 26,
+      "name_arabic": "حم",
+      "name_english": "Juz 26",
+      "page_start": 502,
+      "page_end": 521,
+      "surahs": [
+        { "surah_number": 46, "ayah_start": 1, "ayah_end": 35 },
+        { "surah_number": 47, "ayah_start": 1, "ayah_end": 38 },
+        { "surah_number": 48, "ayah_start": 1, "ayah_end": 29 },
+        { "surah_number": 49, "ayah_start": 1, "ayah_end": 18 },
+        { "surah_number": 50, "ayah_start": 1, "ayah_end": 45 },
+        { "surah_number": 51, "ayah_start": 1, "ayah_end": 30 }
+      ]
+    },
+    {
+      "number": 27,
+      "name_arabic": "قَالَ فَمَا خَطْبُكُمْ",
+      "name_english": "Juz 27",
+      "page_start": 522,
+      "page_end": 541,
+      "surahs": [
+        { "surah_number": 51, "ayah_start": 31, "ayah_end": 60 },
+        { "surah_number": 52, "ayah_start": 1, "ayah_end": 49 },
+        { "surah_number": 53, "ayah_start": 1, "ayah_end": 62 },
+        { "surah_number": 54, "ayah_start": 1, "ayah_end": 55 },
+        { "surah_number": 55, "ayah_start": 1, "ayah_end": 78 },
+        { "surah_number": 56, "ayah_start": 1, "ayah_end": 96 },
+        { "surah_number": 57, "ayah_start": 1, "ayah_end": 29 }
+      ]
+    },
+    {
+      "number": 28,
+      "name_arabic": "قَدْ سَمِعَ اللَّهُ",
+      "name_english": "Juz 28",
+      "page_start": 542,
+      "page_end": 561,
+      "surahs": [
+        { "surah_number": 58, "ayah_start": 1, "ayah_end": 22 },
+        { "surah_number": 59, "ayah_start": 1, "ayah_end": 24 },
+        { "surah_number": 60, "ayah_start": 1, "ayah_end": 13 },
+        { "surah_number": 61, "ayah_start": 1, "ayah_end": 14 },
+        { "surah_number": 62, "ayah_start": 1, "ayah_end": 11 },
+        { "surah_number": 63, "ayah_start": 1, "ayah_end": 11 },
+        { "surah_number": 64, "ayah_start": 1, "ayah_end": 18 },
+        { "surah_number": 65, "ayah_start": 1, "ayah_end": 12 },
+        { "surah_number": 66, "ayah_start": 1, "ayah_end": 12 }
+      ]
+    },
+    {
+      "number": 29,
+      "name_arabic": "تَبَارَكَ الَّذِي",
+      "name_english": "Juz 29",
+      "page_start": 562,
+      "page_end": 581,
+      "surahs": [
+        { "surah_number": 67, "ayah_start": 1, "ayah_end": 30 },
+        { "surah_number": 68, "ayah_start": 1, "ayah_end": 52 },
+        { "surah_number": 69, "ayah_start": 1, "ayah_end": 52 },
+        { "surah_number": 70, "ayah_start": 1, "ayah_end": 44 },
+        { "surah_number": 71, "ayah_start": 1, "ayah_end": 28 },
+        { "surah_number": 72, "ayah_start": 1, "ayah_end": 28 },
+        { "surah_number": 73, "ayah_start": 1, "ayah_end": 20 },
+        { "surah_number": 74, "ayah_start": 1, "ayah_end": 56 },
+        { "surah_number": 75, "ayah_start": 1, "ayah_end": 40 },
+        { "surah_number": 76, "ayah_start": 1, "ayah_end": 31 },
+        { "surah_number": 77, "ayah_start": 1, "ayah_end": 50 }
+      ]
+    },
+    {
+      "number": 30,
+      "name_arabic": "عَمَّ",
+      "name_english": "Juz 30",
+      "page_start": 582,
+      "page_end": 604,
+      "surahs": [
+        { "surah_number": 78, "ayah_start": 1, "ayah_end": 40 },
+        { "surah_number": 79, "ayah_start": 1, "ayah_end": 46 },
+        { "surah_number": 80, "ayah_start": 1, "ayah_end": 42 },
+        { "surah_number": 81, "ayah_start": 1, "ayah_end": 29 },
+        { "surah_number": 82, "ayah_start": 1, "ayah_end": 19 },
+        { "surah_number": 83, "ayah_start": 1, "ayah_end": 36 },
+        { "surah_number": 84, "ayah_start": 1, "ayah_end": 25 },
+        { "surah_number": 85, "ayah_start": 1, "ayah_end": 22 },
+        { "surah_number": 86, "ayah_start": 1, "ayah_end": 17 },
+        { "surah_number": 87, "ayah_start": 1, "ayah_end": 19 },
+        { "surah_number": 88, "ayah_start": 1, "ayah_end": 26 },
+        { "surah_number": 89, "ayah_start": 1, "ayah_end": 30 },
+        { "surah_number": 90, "ayah_start": 1, "ayah_end": 20 },
+        { "surah_number": 91, "ayah_start": 1, "ayah_end": 15 },
+        { "surah_number": 92, "ayah_start": 1, "ayah_end": 21 },
+        { "surah_number": 93, "ayah_start": 1, "ayah_end": 11 },
+        { "surah_number": 94, "ayah_start": 1, "ayah_end": 8 },
+        { "surah_number": 95, "ayah_start": 1, "ayah_end": 8 },
+        { "surah_number": 96, "ayah_start": 1, "ayah_end": 19 },
+        { "surah_number": 97, "ayah_start": 1, "ayah_end": 5 },
+        { "surah_number": 98, "ayah_start": 1, "ayah_end": 8 },
+        { "surah_number": 99, "ayah_start": 1, "ayah_end": 8 },
+        { "surah_number": 100, "ayah_start": 1, "ayah_end": 11 },
+        { "surah_number": 101, "ayah_start": 1, "ayah_end": 11 },
+        { "surah_number": 102, "ayah_start": 1, "ayah_end": 8 },
+        { "surah_number": 103, "ayah_start": 1, "ayah_end": 3 },
+        { "surah_number": 104, "ayah_start": 1, "ayah_end": 9 },
+        { "surah_number": 105, "ayah_start": 1, "ayah_end": 5 },
+        { "surah_number": 106, "ayah_start": 1, "ayah_end": 4 },
+        { "surah_number": 107, "ayah_start": 1, "ayah_end": 7 },
+        { "surah_number": 108, "ayah_start": 1, "ayah_end": 3 },
+        { "surah_number": 109, "ayah_start": 1, "ayah_end": 6 },
+        { "surah_number": 110, "ayah_start": 1, "ayah_end": 3 },
+        { "surah_number": 111, "ayah_start": 1, "ayah_end": 5 },
+        { "surah_number": 112, "ayah_start": 1, "ayah_end": 4 },
+        { "surah_number": 113, "ayah_start": 1, "ayah_end": 5 },
+        { "surah_number": 114, "ayah_start": 1, "ayah_end": 6 }
+      ]
+    }
+  ],
+  "hizb": [
+    { "number": 1, "juz_number": 1, "page_start": 1, "page_end": 11 },
+    { "number": 2, "juz_number": 1, "page_start": 11, "page_end": 21 },
+    { "number": 3, "juz_number": 2, "page_start": 22, "page_end": 31 },
+    { "number": 4, "juz_number": 2, "page_start": 31, "page_end": 41 },
+    { "number": 5, "juz_number": 3, "page_start": 42, "page_end": 51 },
+    { "number": 6, "juz_number": 3, "page_start": 51, "page_end": 61 },
+    { "number": 7, "juz_number": 4, "page_start": 62, "page_end": 71 },
+    { "number": 8, "juz_number": 4, "page_start": 71, "page_end": 81 },
+    { "number": 9, "juz_number": 5, "page_start": 82, "page_end": 91 },
+    { "number": 10, "juz_number": 5, "page_start": 91, "page_end": 101 },
+    { "number": 11, "juz_number": 6, "page_start": 102, "page_end": 111 },
+    { "number": 12, "juz_number": 6, "page_start": 111, "page_end": 121 },
+    { "number": 13, "juz_number": 7, "page_start": 122, "page_end": 131 },
+    { "number": 14, "juz_number": 7, "page_start": 131, "page_end": 141 },
+    { "number": 15, "juz_number": 8, "page_start": 142, "page_end": 151 },
+    { "number": 16, "juz_number": 8, "page_start": 151, "page_end": 161 },
+    { "number": 17, "juz_number": 9, "page_start": 162, "page_end": 171 },
+    { "number": 18, "juz_number": 9, "page_start": 171, "page_end": 181 },
+    { "number": 19, "juz_number": 10, "page_start": 182, "page_end": 191 },
+    { "number": 20, "juz_number": 10, "page_start": 191, "page_end": 201 },
+    { "number": 21, "juz_number": 11, "page_start": 202, "page_end": 211 },
+    { "number": 22, "juz_number": 11, "page_start": 211, "page_end": 221 },
+    { "number": 23, "juz_number": 12, "page_start": 222, "page_end": 231 },
+    { "number": 24, "juz_number": 12, "page_start": 231, "page_end": 241 },
+    { "number": 25, "juz_number": 13, "page_start": 242, "page_end": 251 },
+    { "number": 26, "juz_number": 13, "page_start": 251, "page_end": 261 },
+    { "number": 27, "juz_number": 14, "page_start": 262, "page_end": 271 },
+    { "number": 28, "juz_number": 14, "page_start": 271, "page_end": 281 },
+    { "number": 29, "juz_number": 15, "page_start": 282, "page_end": 291 },
+    { "number": 30, "juz_number": 15, "page_start": 291, "page_end": 301 },
+    { "number": 31, "juz_number": 16, "page_start": 302, "page_end": 311 },
+    { "number": 32, "juz_number": 16, "page_start": 311, "page_end": 321 },
+    { "number": 33, "juz_number": 17, "page_start": 322, "page_end": 331 },
+    { "number": 34, "juz_number": 17, "page_start": 331, "page_end": 341 },
+    { "number": 35, "juz_number": 18, "page_start": 342, "page_end": 351 },
+    { "number": 36, "juz_number": 18, "page_start": 351, "page_end": 361 },
+    { "number": 37, "juz_number": 19, "page_start": 362, "page_end": 371 },
+    { "number": 38, "juz_number": 19, "page_start": 371, "page_end": 381 },
+    { "number": 39, "juz_number": 20, "page_start": 382, "page_end": 391 },
+    { "number": 40, "juz_number": 20, "page_start": 391, "page_end": 401 },
+    { "number": 41, "juz_number": 21, "page_start": 402, "page_end": 411 },
+    { "number": 42, "juz_number": 21, "page_start": 411, "page_end": 421 },
+    { "number": 43, "juz_number": 22, "page_start": 422, "page_end": 431 },
+    { "number": 44, "juz_number": 22, "page_start": 431, "page_end": 441 },
+    { "number": 45, "juz_number": 23, "page_start": 442, "page_end": 451 },
+    { "number": 46, "juz_number": 23, "page_start": 451, "page_end": 461 },
+    { "number": 47, "juz_number": 24, "page_start": 462, "page_end": 471 },
+    { "number": 48, "juz_number": 24, "page_start": 471, "page_end": 481 },
+    { "number": 49, "juz_number": 25, "page_start": 482, "page_end": 491 },
+    { "number": 50, "juz_number": 25, "page_start": 491, "page_end": 501 },
+    { "number": 51, "juz_number": 26, "page_start": 502, "page_end": 511 },
+    { "number": 52, "juz_number": 26, "page_start": 511, "page_end": 521 },
+    { "number": 53, "juz_number": 27, "page_start": 522, "page_end": 531 },
+    { "number": 54, "juz_number": 27, "page_start": 531, "page_end": 541 },
+    { "number": 55, "juz_number": 28, "page_start": 542, "page_end": 551 },
+    { "number": 56, "juz_number": 28, "page_start": 551, "page_end": 561 },
+    { "number": 57, "juz_number": 29, "page_start": 562, "page_end": 571 },
+    { "number": 58, "juz_number": 29, "page_start": 571, "page_end": 581 },
+    { "number": 59, "juz_number": 30, "page_start": 582, "page_end": 593 },
+    { "number": 60, "juz_number": 30, "page_start": 593, "page_end": 604 }
+  ],
+  "sajda": [
+    {
+      "number": 1,
+      "surah_number": 7,
+      "surah_name_english": "Al-A'raf",
+      "ayah": 206,
+      "type": "recommended"
+    },
+    {
+      "number": 2,
+      "surah_number": 13,
+      "surah_name_english": "Ar-Ra'd",
+      "ayah": 15,
+      "type": "recommended"
+    },
+    {
+      "number": 3,
+      "surah_number": 16,
+      "surah_name_english": "An-Nahl",
+      "ayah": 50,
+      "type": "recommended"
+    },
+    {
+      "number": 4,
+      "surah_number": 17,
+      "surah_name_english": "Al-Isra",
+      "ayah": 109,
+      "type": "recommended"
+    },
+    {
+      "number": 5,
+      "surah_number": 19,
+      "surah_name_english": "Maryam",
+      "ayah": 58,
+      "type": "recommended"
+    },
+    {
+      "number": 6,
+      "surah_number": 22,
+      "surah_name_english": "Al-Hajj",
+      "ayah": 18,
+      "type": "recommended"
+    },
+    {
+      "number": 7,
+      "surah_number": 22,
+      "surah_name_english": "Al-Hajj",
+      "ayah": 77,
+      "type": "recommended"
+    },
+    {
+      "number": 8,
+      "surah_number": 25,
+      "surah_name_english": "Al-Furqan",
+      "ayah": 60,
+      "type": "recommended"
+    },
+    {
+      "number": 9,
+      "surah_number": 27,
+      "surah_name_english": "An-Naml",
+      "ayah": 26,
+      "type": "recommended"
+    },
+    {
+      "number": 10,
+      "surah_number": 32,
+      "surah_name_english": "As-Sajdah",
+      "ayah": 15,
+      "type": "obligatory"
+    },
+    {
+      "number": 11,
+      "surah_number": 38,
+      "surah_name_english": "Sad",
+      "ayah": 24,
+      "type": "recommended"
+    },
+    {
+      "number": 12,
+      "surah_number": 41,
+      "surah_name_english": "Fussilat",
+      "ayah": 38,
+      "type": "obligatory"
+    },
+    {
+      "number": 13,
+      "surah_number": 53,
+      "surah_name_english": "An-Najm",
+      "ayah": 62,
+      "type": "obligatory"
+    },
+    {
+      "number": 14,
+      "surah_number": 84,
+      "surah_name_english": "Al-Inshiqaq",
+      "ayah": 21,
+      "type": "recommended"
+    },
+    {
+      "number": 15,
+      "surah_number": 96,
+      "surah_name_english": "Al-Alaq",
+      "ayah": 19,
+      "type": "obligatory"
+    }
+  ]
+}

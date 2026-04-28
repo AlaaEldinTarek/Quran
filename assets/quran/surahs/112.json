@@ -1,0 +1,53 @@
+{
+  "surah_number": 112,
+  "ayahs": [
+    {
+      "number": 6222,
+      "number_in_surah": 1,
+      "number_in_page": 1,
+      "text": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "page": 604,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6223,
+      "number_in_surah": 2,
+      "number_in_page": 2,
+      "text": "ٱللَّهُ ٱلصَّمَدُ",
+      "page": 604,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6224,
+      "number_in_surah": 3,
+      "number_in_page": 3,
+      "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "page": 604,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6225,
+      "number_in_surah": 4,
+      "number_in_page": 4,
+      "text": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌ",
+      "page": 604,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    }
+  ]
+}

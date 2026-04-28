@@ -1,0 +1,41 @@
+{
+  "surah_number": 108,
+  "ayahs": [
+    {
+      "number": 6205,
+      "number_in_surah": 1,
+      "number_in_page": 1,
+      "text": "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+      "page": 602,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6206,
+      "number_in_surah": 2,
+      "number_in_page": 2,
+      "text": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+      "page": 602,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6207,
+      "number_in_surah": 3,
+      "number_in_page": 3,
+      "text": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+      "page": 602,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "surah_number": 1,
+  "ayahs": [
+    {
+      "number": 1,
+      "number_in_surah": 1,
+      "number_in_page": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 2,
+      "number_in_surah": 2,
+      "number_in_page": 2,
+      "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 3,
+      "number_in_surah": 3,
+      "number_in_page": 3,
+      "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 4,
+      "number_in_surah": 4,
+      "number_in_page": 4,
+      "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 5,
+      "number_in_surah": 5,
+      "number_in_page": 5,
+      "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6,
+      "number_in_surah": 6,
+      "number_in_page": 6,
+      "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 7,
+      "number_in_surah": 7,
+      "number_in_page": 7,
+      "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "page": 1,
+      "juz": 1,
+      "hizb": 1,
+      "rub_el_hizb": 1,
+      "sajda": false,
+      "sajda_type": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "surah_number": 110,
+  "ayahs": [
+    {
+      "number": 6214,
+      "number_in_surah": 1,
+      "number_in_page": 1,
+      "text": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "page": 603,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6215,
+      "number_in_surah": 2,
+      "number_in_page": 2,
+      "text": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+      "page": 603,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    },
+    {
+      "number": 6216,
+      "number_in_surah": 3,
+      "number_in_page": 3,
+      "text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "page": 603,
+      "juz": 30,
+      "hizb": 60,
+      "rub_el_hizb": 240,
+      "sajda": false,
+      "sajda_type": null
+    }
+  ]
+}

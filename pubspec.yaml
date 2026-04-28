@@ -1,0 +1,29 @@
+name: quran_mushaf
+description: Complete Madinah Mushaf Quran Kareem for Islamic App
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: ScheherazadeNew
+      fonts:
+        - asset: fonts/NotoNaskhArabic-Regular.ttf
+
+  assets:
+    - assets/quran/
+    - assets/quran/surahs/
